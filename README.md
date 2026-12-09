@@ -3,6 +3,7 @@
 An end-to-end, 3-page Power BI report analyzing financial performance, global logistics delays, and fraud risk across **66K orders** (**$33.05M** net revenue) for a sports-goods retailer.
 
 **Tools:** Power BI Desktop, Power Query (M), DAX, Star Schema modeling
+
 **Dataset:** [DataCo Smart Supply Chain for Big Data Analysis (Kaggle)](https://www.kaggle.com/datasets/shashwatwork/dataco-smart-supply-chain-for-big-data-analysis)
 
 ---
