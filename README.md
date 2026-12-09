@@ -17,19 +17,19 @@ An end-to-end, 3-page Power BI report analyzing financial performance, global lo
 ## Dashboard Pages & Key Insights
 
 ### 1. Executive Summary
-![Executive Summary](page1_executive_summary.png)
+![Executive Summary](images/page1_executive_summary.png)
 * **$33.05M** net revenue, **$3.97M** profit (~12% margin), **66K** orders, **54.82%** late delivery rate.
 * *Fishing* ($6.2M) and *Cleats* ($4.0M) lead category revenue; top SKUs maintain a consistent ~11–12.4% profit margin.
 * Monthly revenue reached **$1.03M** (+3.07% MoM), while monthly orders and late orders declined.
 
 ### 2. Logistics & Geography
-![Logistics & Geography](page2_logistics_geography.png)
+![Logistics & Geography](images/page2_logistics_geography.png)
 * Major SLA gap in **Second Class** (3.99 actual vs. 2.00 scheduled days) and **First Class** (2.00 vs. 1.00). Standard Class meets its schedule (4.00 vs. 4.00).
 * *Europe* (19K orders) and *Pacific Asia* (18K orders) generate the highest volume, while *Central Africa* (57.55%) and *East Africa* (56.77%) have the highest late-delivery rates.
 * A **Shipping Mode** slicer filters the entire page.
 
 ### 3. Customers & Fraud Risk
-![Customers & Fraud Risk](page3_customers_risk.png)
+![Customers & Fraud Risk](images/page3_customers_risk.png)
 * **21K** unique customers, AOV **$502.74**, led by the *Consumer* segment (51.9%).
 * **100% of Suspected Fraud orders (~1K)** were paid via **`TRANSFER`** (`0` fraud cases across *Debit*, *Payment*, and *Cash*).
 * **Recommendation:** adding 2FA verification for `TRANSFER` payments would reduce fraud exposure without slowing other channels.
@@ -37,7 +37,7 @@ An end-to-end, 3-page Power BI report analyzing financial performance, global lo
 ---
 
 ## Data Model
-![Data Model](data_model.png)
+![Data Model](images/data_model.png)
 
 * **Fact table `Orders`:** order metrics, shipping durations, delivery and order status, payment type.
 * **Dimensions (`Geography`, `Date`, `Customers`, `Products`):** split from the raw flat file in Power Query; one-to-many, single-direction relationships.
